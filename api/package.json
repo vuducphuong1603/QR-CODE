@@ -1,0 +1,9 @@
+{
+  "name": "qr-code-api",
+  "version": "1.0.0",
+  "dependencies": {
+    "@prisma/client": "^5.22.0",
+    "@vercel/node": "^3.0.0",
+    "qrcode": "^1.5.3"
+  }
+}
